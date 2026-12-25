@@ -1,5 +1,10 @@
 # Interactive Lead Generation Agent
 
+> **Where this comes from:** the code files carry Google LLC's copyright notice and are shared under the
+> [Apache License 2.0](LICENSE).
+>
+> **Cost:** it runs on Google Cloud Vertex AI, which is a paid service. Check the prices before you use it.
+
 This project is an advanced, interactive lead generation system built on an agentic framework. It intelligently discovers investment patterns from successful companies and uses that knowledge to identify new leads in target markets. The agent is designed to be highly interactive, allowing the user to guide the workflow and make key decisions at critical points.
 
 ## Agentic Architecture: Learning and Prediction
@@ -94,7 +99,7 @@ The system is composed of a hierarchy of specialized agents, each with a specifi
     poetry install
     ```
 
-4.  **Configure your environment:**
+3.  **Configure your environment:**
     -   Copy the `env_example` file to a new file named `.env`:
         ```bash
         cp env_example .env
